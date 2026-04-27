@@ -1,0 +1,146 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #4CAF50, #2e7d32);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* CONTAINER */
+.container {
+  width: 100%;
+  max-width: 600px;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  color: white;
+  margin-bottom: 20px;
+}
+
+header h1 {
+  font-size: 28px;
+}
+
+/* CARDS */
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+/* INPUTS */
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  outline: none;
+  font-size: 14px;
+}
+
+input:focus, textarea:focus {
+  border-color: #4CAF50;
+}
+
+/* BOTÃO PRINCIPAL */
+button {
+  margin-top: 10px;
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background: #4CAF50;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #388e3c;
+}
+
+/* LISTA */
+ul {
+  list-style: none;
+}
+
+/* ITEM */
+li {
+  background: #fafafa;
+  border-left: 5px solid #4CAF50;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 8px;
+  position: relative;
+
+  /* 👇 resolve o problema do botão sobrepor */
+  padding-right: 50px;
+}
+
+li strong {
+  display: block;
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+li span {
+  display: block;
+  margin-bottom: 5px;
+}
+
+li small {
+  color: #777;
+  font-size: 12px;
+}
+
+/* BOTÃO DELETE (AGORA CERTO) */
+.delete-btn {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+
+  width: 30px;
+  height: 30px;
+
+  border-radius: 50%;
+  border: none;
+
+  background: #e53935;
+  color: white;
+  font-weight: bold;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.delete-btn:hover {
+  background: #c62828;
+}
+
+/* RESPONSIVO */
+@media (max-width: 500px) {
+  body {
+    padding: 10px;
+  }
+
+  header h1 {
+    font-size: 22px;
+  }
+}
